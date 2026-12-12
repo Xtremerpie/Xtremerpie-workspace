@@ -567,6 +567,7 @@ export default function AppDetailPage({ params }: PageProps) {
               {/* Download Call-to-action */}
               <div className="pt-2">
                 <DownloadButton
+                  appId={app.id}
                   appName={app.name}
                   downloads={app.downloads}
                   appStatus={app.status}
