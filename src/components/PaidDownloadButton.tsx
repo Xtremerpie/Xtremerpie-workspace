@@ -20,10 +20,12 @@ export default function PaidDownloadButton({
   appId,
   appName,
   className = "",
+  variant = "primary",
 }: {
   appId: string;
   appName: string;
   className?: string;
+  variant?: "primary" | "secondary" | "card";
 }) {
   const [config, setConfig] = useState<CheckoutConfig | null>(null);
   const [busy, setBusy] = useState(false);
@@ -107,10 +109,10 @@ export default function PaidDownloadButton({
         type="button"
         onClick={startCheckout}
         disabled={!config?.enabled || busy}
-        className="group flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl font-semibold text-sm tracking-wide text-zinc-950 bg-gradient-to-r from-gold-400 via-gold-500 to-gold-600 hover:from-gold-300 hover:to-gold-500 disabled:opacity-50 disabled:cursor-not-allowed shadow-[0_0_25px_rgba(212,175,55,0.25)] transition-all"
+        className={variant === "card" ? "group flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold tracking-wide text-zinc-950 bg-gradient-to-r from-gold-400 to-gold-500 disabled:opacity-50 disabled:cursor-not-allowed transition-all" : "group flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl font-semibold text-sm tracking-wide text-zinc-950 bg-gradient-to-r from-gold-400 via-gold-500 to-gold-600 hover:from-gold-300 hover:to-gold-500 disabled:opacity-50 disabled:cursor-not-allowed shadow-[0_0_25px_rgba(212,175,55,0.25)] transition-all"}
       >
         {busy ? <Loader2 className="w-4 h-4 animate-spin" /> : <Download className="w-4 h-4" />}
-        <span>{config?.enabled ? `Buy & Download · ${price}` : "Paid Download Setup Pending"}</span>
+        <span>{config?.enabled ? (variant === "card" ? `Buy · ${price}` : `Buy & Download · ${price}`) : (variant === "card" ? "Paid" : "Paid Download Setup Pending")}</span>
       </button>
       <div className="flex items-center justify-center gap-1.5 text-[10px] text-zinc-500">
         <ShieldCheck className="w-3 h-3 text-emerald-400" />
