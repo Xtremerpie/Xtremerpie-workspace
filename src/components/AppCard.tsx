@@ -124,6 +124,7 @@ export default function AppCard({ app, featuredView = false }: AppCardProps) {
         </Link>
 
         <DownloadButton
+          appId={app.id}
           appName={app.name}
           downloads={app.downloads}
           appStatus={app.status}
