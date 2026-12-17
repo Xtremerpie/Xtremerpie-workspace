@@ -95,8 +95,8 @@ export const apps: AppData[] = [
     downloads: {
       windowsInstaller: {
         label: "Windows Installer (.exe)",
-        url: "https://drive.google.com/file/d/1EosbxCbgb0y92JW5jRcrWj_yVpj6rN5w/view?usp=drive_link", // Replace with your Google Drive share or direct link
-        fileSize: "116 MB",
+        url: "https://drive.google.com/file/d/1__Mc-1RcltZEZyg1QCxrN1Ruz9qvh-ch/view?usp=drive_link", // Replace with your Google Drive share or direct link
+        fileSize: "116.2 MB",
         checksum: "8f7e2a9b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f",
         format: "exe",
         platform: "windows",
@@ -276,7 +276,7 @@ export const apps: AppData[] = [
       },
       portable: {
         label: "Portable Standalone",
-        url: "PASTE_PORTABLE_LINK_HERE",
+        url: "https://drive.google.com/file/d/1jNNIWfWup1qVC9fG2QgtwkvEpg9KI12z/view?usp=drive_link",
         fileSize: "19.8 MB",
         format: "portable",
         platform: "windows",
