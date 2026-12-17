@@ -76,7 +76,7 @@ export const apps: AppData[] = [
     id: "xtreme-ai-browser",
     name: "Xtreme AI Browser",
     tagline: "AI-Powered Next-Generation Desktop Browser",
-    version: "0.8.0",
+    version: "0.8.4",
     status: "available",
     category: "AI Tools",
     description: "An AI-powered desktop browser with integrated Rafail AI, profiles, identity management, and advanced privacy tools.",
@@ -89,7 +89,7 @@ export const apps: AppData[] = [
     logo: "/images/apps/xtreme-browser.svg",
     platform: "Windows 10 / 11 (64-bit)",
     fileSize: "116.2 MB",
-    releaseDate: "2026-10-18",
+    releaseDate: "2026-12-17",
     featured: true,
     githubUrl: "https://github.com/Xtremerpie",
     downloads: {
@@ -195,7 +195,7 @@ export const apps: AppData[] = [
     releases: [
       {
         version: "0.6.0",
-        date: "2026-06-11",
+        date: "2026-06-17",
         isLatest: true,
         highlight: "Rafail AI 2.0 sidebar integration, enhanced multi-profile sandboxing, and reduced memory footprint.",
         changes: [
