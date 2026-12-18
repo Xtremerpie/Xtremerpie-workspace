@@ -103,9 +103,9 @@ export const apps: AppData[] = [
         isPrimary: true,
       },
       portable: {
-        label: "Portable Version (.zip)",
-        url: "PASTE_PORTABLE_LINK_HERE",
-        fileSize: "78.6 MB",
+        label: "Portable Version (apk)",
+        url: "https://drive.google.com/file/d/1gm1C8FcPquA7ljP5qI4evmR8Rzhlmkw3/view?usp=drive_link",
+        fileSize: "10.3 MB",
         format: "portable",
         platform: "windows",
       },
@@ -268,7 +268,7 @@ export const apps: AppData[] = [
       windowsInstaller: {
         label: "Windows Download (.exe)",
         url: "https://drive.google.com/file/d/1jNNIWfWup1qVC9fG2QgtwkvEpg9KI12z/view?usp=drive_link",
-        fileSize: "24.5 MB",
+        fileSize: "21.5 MB",
         checksum: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         format: "exe",
         platform: "windows",
@@ -277,7 +277,7 @@ export const apps: AppData[] = [
       portable: {
         label: "Portable Standalone",
         url: "https://drive.google.com/file/d/1jNNIWfWup1qVC9fG2QgtwkvEpg9KI12z/view?usp=drive_link",
-        fileSize: "19.8 MB",
+        fileSize: "21.5 MB",
         format: "portable",
         platform: "windows",
       },
