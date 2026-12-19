@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">RAPHAEL AI</title>
+  <desc id="desc">An original geometric gold core on a graphite background with a subtle crimson accent.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1b25"/><stop offset="1" stop-color="#08090e"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0b2"/><stop offset=".48" stop-color="#d4af37"/><stop offset="1" stop-color="#8d6417"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#d4af37" stop-opacity=".25"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect x="12" y="12" width="488" height="488" rx="112" fill="url(#bg)" stroke="#d4af37" stroke-opacity=".32" stroke-width="3"/>
+  <circle cx="256" cy="248" r="190" fill="url(#glow)"/>
+  <circle cx="256" cy="248" r="132" fill="none" stroke="#d4af37" stroke-opacity=".18" stroke-width="2"/>
+  <circle cx="256" cy="248" r="112" fill="none" stroke="#a92c38" stroke-opacity=".45" stroke-width="3" stroke-dasharray="18 14"/>
+  <path d="M256 104 386 178 386 318 256 392 126 318 126 178Z" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M256 145 346 197 346 299 256 351 166 299 166 197Z" fill="#11131b" stroke="url(#gold)" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M256 175 321 212 321 284 256 321 191 284 191 212Z" fill="url(#gold)" fill-opacity=".13" stroke="url(#gold)" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M256 190 306 248 256 306 206 248Z" fill="url(#gold)" stroke="#fff0b2" stroke-opacity=".8" stroke-width="3"/>
+  <path d="M256 190V306M206 248H306" stroke="#17120a" stroke-opacity=".65" stroke-width="3"/>
+  <circle cx="256" cy="248" r="13" fill="#fff0b2"/>
+  <circle cx="256" cy="248" r="28" fill="none" stroke="#d4af37" stroke-opacity=".5" stroke-width="2" filter="url(#shadow)"/>
+  <path d="M95 256h34M383 256h34M256 74v28M256 394v28" stroke="#d4af37" stroke-opacity=".65" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="95" cy="256" r="5" fill="#d4af37"/><circle cx="417" cy="256" r="5" fill="#d4af37"/>
+</svg>
