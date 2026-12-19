@@ -420,7 +420,7 @@ export const apps: AppData[] = [
       {
         title: "Full Desktop AI Application",
         description: "A standalone resizable workspace with Home, AI Chat, Conversations, Memory, Reminders, Voice, Skills & Tools, Providers & Models, Permissions, Settings, and About.",
-        iconName: "Monitor",
+        iconName: "Layers",
         highlight: true,
       },
       {
@@ -443,7 +443,7 @@ export const apps: AppData[] = [
       {
         title: "Persistent Memory & Routines",
         description: "Store useful facts and commitments, manage conversation history, create repeating reminders, schedule background jobs, and use focus blocks or briefings.",
-        iconName: "Brain",
+        iconName: "Clock",
       },
       {
         title: "Screen & Visual Assistance",
@@ -453,12 +453,12 @@ export const apps: AppData[] = [
       {
         title: "Optional Voice",
         description: "Text-first by default, with optional Fish Audio, Gemini TTS, VoiceStudio output, and Parakeet speech recognition.",
-        iconName: "AudioLines",
+        iconName: "Music",
       },
       {
         title: "Permission-Gated Tools & MCP",
         description: "File and command actions sit behind explicit safety permissions; learned SKILL.md workflows and MCP integrations require user configuration and approval.",
-        iconName: "ShieldCheck",
+        iconName: "Shield",
       },
       {
         title: "Automatic Low-Resource Mode",
@@ -471,7 +471,13 @@ export const apps: AppData[] = [
         iconName: "Lock",
       },
     ],
-    screenshots: [],
+    screenshots: [
+      {
+        url: "/images/screenshots/raphael-ai-overview.svg",
+        caption: "Concept artwork illustrating the full desktop workspace and floating companion connected to one shared engine; this is not a live application screenshot.",
+        isCover: true,
+      },
+    ],
     installation: [
       {
         step: 1,
