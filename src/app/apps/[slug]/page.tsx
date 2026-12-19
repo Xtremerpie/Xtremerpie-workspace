@@ -270,7 +270,7 @@ export default function AppDetailPage({ params }: PageProps) {
 
             <div>
               <span className="text-zinc-500 block uppercase text-[10px]">License</span>
-              <span className="text-emerald-400 mt-1 block font-medium">Independent / Free</span>
+              <span className="text-emerald-400 mt-1 block font-medium">{app.license || "Independent / Free"}</span>
             </div>
           </div>
         </div>
