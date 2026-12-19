@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">RAPHAEL AI architecture concept</title>
+<desc id="desc">Illustrative concept artwork showing the full RAPHAEL AI desktop workspace and its floating companion connected to one shared engine.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080910"/><stop offset="1" stop-color="#171522"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7e7a5"/><stop offset=".5" stop-color="#d4af37"/><stop offset="1" stop-color="#8c641c"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1c1f2d"/><stop offset="1" stop-color="#10121b"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1440" height="900" rx="36" fill="url(#bg)"/>
+<circle cx="700" cy="420" r="330" fill="#d4af37" opacity=".07" filter="url(#glow)"/>
+<text x="90" y="100" fill="#d4af37" font-family="Arial,sans-serif" font-size="18" letter-spacing="7">XTREMERPIE  /  DESKTOP AI WORKSPACE</text>
+<text x="90" y="165" fill="#fff" font-family="Arial,sans-serif" font-size="58" font-weight="700">RAPHAEL AI</text>
+<text x="92" y="207" fill="#a6a7b2" font-family="Arial,sans-serif" font-size="22">One analytical engine. Two connected interfaces.</text>
+<!-- Main app window -->
+<rect x="90" y="270" width="850" height="490" rx="24" fill="url(#panel)" stroke="#d4af37" stroke-opacity=".42" stroke-width="2"/>
+<path d="M90 320H940" stroke="#ffffff" stroke-opacity=".1"/>
+<circle cx="124" cy="296" r="6" fill="#b94a52"/><circle cx="148" cy="296" r="6" fill="#d4af37"/><circle cx="172" cy="296" r="6" fill="#6f9b82"/>
+<text x="205" y="303" fill="#e8e2ce" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">RAPHAEL AI  /  DESKTOP</text>
+<rect x="112" y="342" width="190" height="390" rx="14" fill="#0b0d15" stroke="#ffffff" stroke-opacity=".07"/>
+<text x="138" y="383" fill="#d4af37" font-family="Arial,sans-serif" font-size="15" font-weight="700">WORKSPACE</text>
+<g fill="#9ea0ad" font-family="Arial,sans-serif" font-size="15">
+ <text x="138" y="430">Home</text><text x="138" y="473">AI Chat</text><text x="138" y="516">Conversations</text><text x="138" y="559">Memory</text><text x="138" y="602">Reminders</text><text x="138" y="645">Voice &amp; Tools</text><text x="138" y="688">Settings</text>
+</g>
+<rect x="326" y="342" width="590" height="390" rx="14" fill="#121521" stroke="#ffffff" stroke-opacity=".07"/>
+<text x="360" y="386" fill="#fff" font-family="Arial,sans-serif" font-size="25" font-weight="700">Good evening.</text>
+<text x="360" y="419" fill="#a6a7b2" font-family="Arial,sans-serif" font-size="16">Your workspace, memory and tools are connected.</text>
+<rect x="360" y="455" width="520" height="86" rx="13" fill="#1b1e2b" stroke="#d4af37" stroke-opacity=".25"/>
+<text x="385" y="490" fill="#d4af37" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">AI CHAT</text>
+<text x="385" y="518" fill="#e7e7eb" font-family="Arial,sans-serif" font-size="16">Ask, plan, analyze, and work with your configured AI provider.</text>
+<rect x="360" y="561" width="250" height="135" rx="13" fill="#1b1e2b" stroke="#ffffff" stroke-opacity=".08"/>
+<rect x="630" y="561" width="250" height="135" rx="13" fill="#1b1e2b" stroke="#ffffff" stroke-opacity=".08"/>
+<text x="385" y="597" fill="#d4af37" font-family="Arial,sans-serif" font-size="14">PERSISTENT MEMORY</text>
+<text x="385" y="627" fill="#b8bac5" font-family="Arial,sans-serif" font-size="15">Facts · Context · Sessions</text>
+<text x="655" y="597" fill="#d4af37" font-family="Arial,sans-serif" font-size="14">TOOLS &amp; ROUTINES</text>
+<text x="655" y="627" fill="#b8bac5" font-family="Arial,sans-serif" font-size="15">Reminders · Skills · MCP</text>
+<!-- Connector -->
+<path d="M940 520 C1010 520 1010 520 1060 520" fill="none" stroke="url(#gold)" stroke-width="4" stroke-dasharray="8 9"/>
+<circle cx="1000" cy="520" r="8" fill="#d4af37"/>
+<!-- Companion -->
+<rect x="1060" y="350" width="290" height="340" rx="28" fill="url(#panel)" stroke="#d4af37" stroke-opacity=".55" stroke-width="2"/>
+<text x="1092" y="395" fill="#d4af37" font-family="Arial,sans-serif" font-size="14" letter-spacing="3">COMPANION</text>
+<circle cx="1205" cy="510" r="94" fill="#d4af37" opacity=".08"/>
+<path d="M1205 421 1280 465 1280 553 1205 597 1130 553 1130 465Z" fill="none" stroke="url(#gold)" stroke-width="6"/>
+<path d="M1205 450 1255 479 1255 539 1205 568 1155 539 1155 479Z" fill="#d4af37" fill-opacity=".12" stroke="#f1d986" stroke-width="3"/>
+<path d="M1205 468 1240 509 1205 550 1170 509Z" fill="url(#gold)"/>
+<text x="1205" y="635" text-anchor="middle" fill="#f3e7bf" font-family="Arial,sans-serif" font-size="17" font-weight="700">RAPHAEL CORE</text>
+<text x="1205" y="663" text-anchor="middle" fill="#9fa1ad" font-family="Arial,sans-serif" font-size="13">Quick panel · Shared context</text>
+<text x="720" y="825" text-anchor="middle" fill="#777986" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">CONCEPT ARTWORK · NOT A LIVE APPLICATION SCREENSHOT</text>
+</svg>
