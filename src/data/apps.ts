@@ -384,7 +384,7 @@ export const apps: AppData[] = [
     name: "RAPHAEL AI",
     tagline: "One Analytical AI Engine. Two Connected Desktop Interfaces.",
     version: "0.1.0-dev",
-    status: "development",
+    status: "available",
     category: "AI Tools",
     description: "A Windows desktop AI workstation combining a full assistant application, a lightweight floating companion, and one shared memory-aware engine.",
     longDescription:
@@ -395,7 +395,7 @@ export const apps: AppData[] = [
       "Windows users, students, developers, and power users who want a configurable AI workspace with persistent context, optional voice, visual assistance, reminders, and permission-gated desktop tools.",
     logo: "/images/apps/raphael-ai.svg",
     platform: "Windows 11 (64-bit)",
-    fileSize: "Windows build pending",
+    fileSize: "50.6",
     releaseDate: "2026-12-19",
     featured: true,
     license: "AGPL-3.0",
@@ -404,16 +404,16 @@ export const apps: AppData[] = [
       // Then change status to "available" when the installer has been tested.
       windowsInstaller: {
         label: "RAPHAEL AI Setup (.exe)",
-        url: "PASTE_RAPHAEL_INSTALLER_GOOGLE_DRIVE_LINK_HERE",
-        fileSize: "Pending build",
+        url: "https://drive.google.com/file/d/1dSX5E-j6lCPIXj5gldcgJatMJVZpPTd7/view?usp=drive_link",
+        fileSize: "50.6",
         format: "exe",
         platform: "windows",
         isPrimary: true,
       },
       portable: {
         label: "Portable Edition (.zip)",
-        url: "PASTE_RAPHAEL_PORTABLE_GOOGLE_DRIVE_LINK_HERE",
-        fileSize: "Pending build",
+        url: "https://drive.google.com/file/d/1TZkweJfCdV4XtUqpvXwV24sLbact5vPz/view?usp=drive_link",
+        fileSize: "21.5",
         format: "zip",
         platform: "windows",
       },
