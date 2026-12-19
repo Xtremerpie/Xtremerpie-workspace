@@ -379,6 +379,198 @@ export const apps: AppData[] = [
     ],
   },
   {
+    id: "raphael-ai",
+    name: "RAPHAEL AI",
+    tagline: "One Analytical AI Engine. Two Connected Desktop Interfaces.",
+    version: "0.1.0-dev",
+    status: "development",
+    category: "AI Tools",
+    description: "A Windows desktop AI workstation combining a full assistant application, a lightweight floating companion, and one shared memory-aware engine.",
+    longDescription:
+      "RAPHAEL AI is an analytical personal AI workstation built around one shared engine and two connected interfaces: a full resizable desktop application and a lightweight floating companion with a system-tray Quick Panel. Both interfaces share conversations, settings, persistent memory, reminders, skills, MCP connections, and permissions. RAPHAEL is an original assistant persona inspired by calm, analytical AI archetypes; it is powered by the AI provider, model, and tools the user configures and is not genuinely conscious or independently sentient.",
+    problemSolved:
+      "AI assistants are often fragmented across browser tabs, separate desktop utilities, and disconnected memory stores. RAPHAEL AI brings the full assistant workspace and quick-access companion together while keeping their engine, conversations, memory, and permissions synchronized.",
+    whoIsItFor:
+      "Windows users, students, developers, and power users who want a configurable AI workspace with persistent context, optional voice, visual assistance, reminders, and permission-gated desktop tools.",
+    logo: "/images/apps/raphael-ai.svg",
+    platform: "Windows 11 (64-bit)",
+    fileSize: "Windows build pending",
+    releaseDate: "2026-12-19",
+    featured: true,
+    downloads: {
+      // Add the public Google Drive share URL after the signed Windows release is built.
+      // Then change status to "available" when the installer has been tested.
+      windowsInstaller: {
+        label: "RAPHAEL AI Setup (.exe)",
+        url: "PASTE_RAPHAEL_INSTALLER_GOOGLE_DRIVE_LINK_HERE",
+        fileSize: "Pending build",
+        format: "exe",
+        platform: "windows",
+        isPrimary: true,
+      },
+      portable: {
+        label: "Portable Edition (.zip)",
+        url: "PASTE_RAPHAEL_PORTABLE_GOOGLE_DRIVE_LINK_HERE",
+        fileSize: "Pending build",
+        format: "zip",
+        platform: "windows",
+      },
+    },
+    features: [
+      {
+        title: "Full Desktop AI Application",
+        description: "A standalone resizable workspace with Home, AI Chat, Conversations, Memory, Reminders, Voice, Skills & Tools, Providers & Models, Permissions, Settings, and About.",
+        iconName: "Monitor",
+        highlight: true,
+      },
+      {
+        title: "Floating Desktop Companion",
+        description: "An always-accessible lightweight overlay with the RAPHAEL geometric core, eight preserved animated companion looks, and a compact system-tray Quick Panel.",
+        iconName: "Sparkles",
+        highlight: true,
+      },
+      {
+        title: "One Shared Engine & Memory",
+        description: "The full application and companion use the same Node.js sidecar and share settings, conversations, memory, reminders, skills, MCP connections, and permissions.",
+        iconName: "Network",
+        highlight: true,
+      },
+      {
+        title: "Multi-Provider AI",
+        description: "Connect supported Claude, ChatGPT/OpenAI, Gemini, OpenRouter, DeepSeek, Groq, xAI, Ollama, LM Studio, or compatible providers. Credentials and provider access are configured by the user.",
+        iconName: "Bot",
+      },
+      {
+        title: "Persistent Memory & Routines",
+        description: "Store useful facts and commitments, manage conversation history, create repeating reminders, schedule background jobs, and use focus blocks or briefings.",
+        iconName: "Brain",
+      },
+      {
+        title: "Screen & Visual Assistance",
+        description: "Optional screen awareness, area capture, window reading, OCR, visual walkthroughs, diagrams, charts, timelines, and interactive learning visuals.",
+        iconName: "Eye",
+      },
+      {
+        title: "Optional Voice",
+        description: "Text-first by default, with optional Fish Audio, Gemini TTS, VoiceStudio output, and Parakeet speech recognition.",
+        iconName: "AudioLines",
+      },
+      {
+        title: "Permission-Gated Tools & MCP",
+        description: "File and command actions sit behind explicit safety permissions; learned SKILL.md workflows and MCP integrations require user configuration and approval.",
+        iconName: "ShieldCheck",
+      },
+      {
+        title: "Automatic Low-Resource Mode",
+        description: "Auto-enabled on systems with 5.5 GB RAM or less: reduces decorative work, lowers cursor polling, lazy-loads the full window, and prefers cloud AI providers.",
+        iconName: "Cpu",
+      },
+      {
+        title: "Privacy & Local Data Control",
+        description: "No developer telemetry is declared. RAPHAEL data lives in the user's application data folder with non-destructive migration from legacy Roamies data locations.",
+        iconName: "Lock",
+      },
+    ],
+    screenshots: [],
+    installation: [
+      {
+        step: 1,
+        title: "Windows Release Build in Preparation",
+        description: "The source, sidecar assets, and frontend have been prepared. The native Windows installer and portable archive still need a successful cloud build and installation test.",
+        warning: "Do not treat this development listing as a published or verified installer. Download buttons will be enabled only after the release files are uploaded and the status is changed to available.",
+      },
+      {
+        step: 2,
+        title: "Connect the Release Downloads",
+        description: "After the Windows build is verified, upload RAPHAEL-AI-Setup.exe and RAPHAEL-AI-Portable-win-x64.zip to Google Drive. Paste each share URL into the matching downloads entry in src/data/apps.ts.",
+        tip: "Set the Drive files to Anyone with the link can view. Do not publish API keys, personal data, or development files.",
+      },
+      {
+        step: 3,
+        title: "Install RAPHAEL AI",
+        description: "When the tested release is available, download the Windows installer, run setup, and follow the installation wizard. The portable edition can be extracted and launched from its folder.",
+      },
+      {
+        step: 4,
+        title: "Configure an AI Provider",
+        description: "On first launch, sign in or configure a supported AI provider and model. RAPHAEL AI does not include paid provider access or API credentials.",
+      },
+      {
+        step: 5,
+        title: "Review Permissions & Privacy",
+        description: "Choose whether to enable optional voice, screen awareness, file and command tools, skills, and MCP connections. Keep permissions disabled unless you need the corresponding capability.",
+      },
+    ],
+    requirements: {
+      os: "Windows 11 (64-bit)",
+      processor: "64-bit dual-core processor; Intel Celeron J3355-class hardware is within the project's low-resource target",
+      ram: "4 GB minimum target; 8 GB or more recommended",
+      storage: "Final installer size and storage requirement pending the verified release build",
+      architecture: "x64 (64-bit Intel/AMD)",
+      additional: [
+        "Internet connection and a user-configured AI provider for cloud AI features",
+        "Local Ollama/LM Studio models are optional and may be slow on low-end CPUs",
+        "The optional Parakeet speech model is approximately 670 MB and is off by default",
+      ],
+    },
+    releases: [
+      {
+        version: "0.1.0-dev",
+        date: "2026-12-19",
+        isLatest: true,
+        highlight: "Unified desktop application and floating companion prepared for the first Windows release build.",
+        changes: [
+          "Added the RAPHAEL AI identity and shared-engine desktop architecture.",
+          "Prepared persistent memory, reminders, conversations, provider configuration, voice, visual assistance, skills, and permission-gated tools.",
+          "Prepared Windows frontend assets, sidecar bundles, Node.js runtime, and ONNX Runtime assets.",
+          "Added a Windows cloud-build workflow and release packaging automation.",
+        ],
+        knownIssues: [
+          "The Windows installer and portable archive have not yet been built and runtime-verified.",
+          "An AI provider or API/OAuth configuration is required for connected AI features.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Is RAPHAEL AI genuinely conscious or independently intelligent?",
+        answer: "No. RAPHAEL AI is an original assistant persona and software environment. Its responses and capabilities depend on the AI provider, model, and tools configured by the user.",
+      },
+      {
+        question: "Does RAPHAEL AI include an AI model or API access?",
+        answer: "No paid provider access or API keys are bundled. Configure a supported cloud provider or optionally connect a local Ollama, LM Studio, or compatible server.",
+      },
+      {
+        question: "Can it run on a computer with 4 GB RAM?",
+        answer: "The project includes an automatic low-resource mode intended for systems with 5.5 GB RAM or less. Cloud AI is recommended; local models and local speech recognition can be demanding and remain optional.",
+      },
+      {
+        question: "Do the full application and floating companion share memory?",
+        answer: "Yes. Both interfaces connect to the same engine and share settings, conversations, memory, reminders, skills, MCP connections, and permissions.",
+      },
+      {
+        question: "Where is RAPHAEL AI data stored?",
+        answer: "On Windows, application data is stored in %APPDATA%\\RAPHAEL\\Data. Migration from legacy Roamies data is designed to preserve the original files and avoid overwriting newer RAPHAEL data.",
+      },
+      {
+        question: "Is every credential encrypted with Windows DPAPI?",
+        answer: "No. Voice, MCP, and sync keys are encrypted with Windows DPAPI in Data/secrets.json. The upstream GG provider authentication file at %USERPROFILE%\\.gg\\auth.json is not DPAPI-encrypted by that upstream component; review the privacy documentation before configuring credentials.",
+      },
+      {
+        question: "Are file, command, and MCP actions automatic?",
+        answer: "No. File and command execution is guarded by explicit permission controls, and MCP integrations require configuration and approval. Review permissions before enabling these capabilities.",
+      },
+      {
+        question: "When will the Windows download be available?",
+        answer: "The Windows installer and portable archive are pending a successful cloud build and real installation/runtime verification. Download links will be published after those checks pass.",
+      },
+      {
+        question: "What license does RAPHAEL AI use?",
+        answer: "RAPHAEL AI is licensed under AGPL-3.0 and is a modified derivative of Roamies by Ken Kai. Preserve the project's LICENSE, THIRD_PARTY_NOTICES.md, upstream notices, and applicable source-distribution obligations.",
+      },
+    ],
+  },
+  {
     id: "rafail-ai",
     name: "Rafail AI",
     tagline: "Your AI Assistant & Intelligent Desktop Environment Project",
