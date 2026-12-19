@@ -62,6 +62,7 @@ export interface AppData {
   releaseDate: string;
   featured?: boolean;
   githubUrl?: string;
+  license?: string;
   downloads: DownloadsCollection;
   features: Feature[];
   screenshots: Screenshot[];
@@ -397,6 +398,7 @@ export const apps: AppData[] = [
     fileSize: "Windows build pending",
     releaseDate: "2026-12-19",
     featured: true,
+    license: "AGPL-3.0",
     downloads: {
       // Add the public Google Drive share URL after the signed Windows release is built.
       // Then change status to "available" when the installer has been tested.
