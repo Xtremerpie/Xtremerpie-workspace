@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+<title id="title">AURIX</title>
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7dd3fc"/><stop offset=".52" stop-color="#c084fc"/><stop offset="1" stop-color="#f0abfc"/></linearGradient>
+  <radialGradient id="bg"><stop stop-color="#17243b"/><stop offset="1" stop-color="#070910"/></radialGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="18" y="18" width="476" height="476" rx="112" fill="url(#bg)" stroke="#334155" stroke-width="4"/>
+<path d="M256 75 420 169v174l-164 94L92 343V169Z" fill="none" stroke="url(#g)" stroke-width="10" filter="url(#glow)"/>
+<path d="m256 137 104 60v118l-104 60-104-60V197Z" fill="#0b1220" stroke="url(#g)" stroke-width="8"/>
+<path d="m177 310 79-143 79 143h-42l-37-70-37 70Z" fill="url(#g)" filter="url(#glow)"/>
+<circle cx="256" cy="256" r="14" fill="#fff"/>
+<path d="M72 256h58M382 256h58M256 72v48M256 392v48" stroke="#bae6fd" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+</svg>
