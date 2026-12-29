@@ -160,6 +160,26 @@ export default function UpdatesPage() {
             );
           })}
         </div>
+
+        <section className="mt-16 pt-10 border-t border-white/[0.08]">
+          <div className="mb-5">
+            <p className="text-xs font-mono uppercase tracking-[0.22em] text-gold-400">Explore the ecosystem</p>
+            <h2 className="mt-2 text-2xl sm:text-3xl font-bold text-white">Applications</h2>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            {[
+              { label: "Xtreme AI Browser v0.6.0", href: "/apps/xtreme-ai-browser" },
+              { label: "Awaken Alert App v1.0.0", href: "/apps/awaken" },
+              { label: "Rafail AI Preview", href: "/apps/rafail-ai" },
+              { label: "VYRXONE Forge", href: "/apps/vyrxone-forge" },
+            ].map((app) => (
+              <Link key={app.href} href={app.href} className="group flex items-center justify-between rounded-xl border border-white/[0.08] bg-white/[0.025] px-4 py-3 text-sm text-zinc-300 transition-all hover:border-gold-500/30 hover:text-gold-300">
+                <span>{app.label}</span>
+                <ArrowRight className="h-4 w-4 text-gold-400 transition-transform group-hover:translate-x-1" />
+              </Link>
+            ))}
+          </div>
+        </section>
       </div>
     </div>
   );
