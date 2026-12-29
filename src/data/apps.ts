@@ -747,6 +747,153 @@ export const apps: AppData[] = [
         answer: "It is being engineered primarily in TypeScript and Python for optimal performance and cross-platform automation capabilities.",
       },
     ],
+  },,
+  {
+    id: "aurix",
+    name: "AURIX",
+    tagline: "A Personal AI Command Environment — Six Worlds. One Assistant.",
+    version: "1.0.0",
+    status: "development",
+    category: "AI Tools",
+    description: "A native Windows desktop AI assistant with an animated holographic interface, voice interaction, six immersive visual themes, persistent settings, and configurable AI providers.",
+    longDescription: "AURIX 1.0 is a native C# and .NET 10 desktop AI environment reimagined from the ITACHI codebase. Its interface combines a central AI cockpit with an animated visual system, a permanent command dock, a dedicated Settings window, and six distinct atmospheric themes. The Windows release has been compiled, launched, visually inspected, and packaged as a self-contained installer and portable archive. Cloud AI providers can be configured by the user; live cloud API calls still require provider credentials and have not been verified in this release report.",
+    problemSolved: "AI tools are often scattered across browser tabs and separate utilities. AURIX brings assistant controls, voice interaction, provider configuration, and a customizable desktop interface into one focused environment.",
+    whoIsItFor: "Windows users, students, developers, and AI enthusiasts who want a customizable desktop assistant with voice controls, multiple AI-provider options, and an immersive interface.",
+    logo: "/images/apps/aurix.svg",
+    platform: "Windows 10 / 11 (64-bit)",
+    fileSize: "83.84 MB installer · 83.79 MB portable ZIP",
+    releaseDate: "2026-12-29",
+    featured: true,
+    downloads: {
+      windowsInstaller: {
+        label: "AURIX Windows Installer (.exe)",
+        url: "",
+        fileSize: "83.84 MB",
+        format: "exe",
+        platform: "windows",
+        isPrimary: true,
+      },
+      portable: {
+        label: "AURIX Portable Edition (.zip)",
+        url: "",
+        fileSize: "83.79 MB",
+        format: "zip",
+        platform: "windows",
+      },
+    },
+    features: [
+      {
+        title: "Six Immersive Visual Worlds",
+        description: "Switch between Aurora Nexus, Cosmic Purple, Green Forest, Cherry Blossom, Cozy Winter, and Obsidian Elite, each with its own artwork, lighting, borders, and ambient particle effects.",
+        iconName: "Sparkles",
+        highlight: true,
+      },
+      {
+        title: "Animated AI Cockpit",
+        description: "A native Direct3D 11 interface with an animated optical-core presentation, atmospheric effects, and a dedicated command dock.",
+        iconName: "Eye",
+        highlight: true,
+      },
+      {
+        title: "Voice Interaction",
+        description: "Voice-oriented controls and companion listening/speaking interface states. Actual speech recognition and synthesis availability depends on the configured runtime components and devices.",
+        iconName: "Mic",
+      },
+      {
+        title: "Multi-Provider AI Registry",
+        description: "Provider integrations for Google Gemini, OpenAI, Anthropic Claude, OpenRouter, Groq, Ollama, and an offline fast path. Cloud use requires the user's own API key; live provider requests were not part of the release verification.",
+        iconName: "Network",
+        highlight: true,
+      },
+      {
+        title: "Persistent Settings & Theme Selection",
+        description: "Open Settings and Themes from the permanent dock. Theme choice, particle density, and selected settings state persist between launches.",
+        iconName: "Settings",
+      },
+      {
+        title: "Self-Contained Windows Packages",
+        description: "Includes a Windows installer and portable ZIP with the required .NET runtime components, theme artwork, fonts, sounds, and application executables.",
+        iconName: "Download",
+      },
+    ],
+    screenshots: [],
+    installation: [
+      {
+        step: 1,
+        title: "Download the AURIX Release",
+        description: "The Windows installer and portable package have been built, but public download links are not connected yet. Download buttons will be enabled after the release files are hosted.",
+      },
+      {
+        step: 2,
+        title: "Install or Extract",
+        description: "When the public package is available, run AURIX-Setup-1.0.0-x64.exe or extract AURIX-Portable-1.0.0-x64.zip and launch app\\ItachiSpatial.exe.",
+        warning: "The installer is unsigned, so Windows SmartScreen may show an unfamiliar-app warning. Only install a release obtained from the official Xtremerpie download page.",
+      },
+      {
+        step: 3,
+        title: "Configure Your AI Provider",
+        description: "Open Settings from the permanent dock and configure a supported provider with your own API credentials, or use the offline fast path where supported.",
+      },
+      {
+        step: 4,
+        title: "Choose Your Theme",
+        description: "Open Themes and select one of the six visual environments. Your selected theme and particle density are saved between launches.",
+      },
+    ],
+    requirements: {
+      os: "Windows 10 / Windows 11 (64-bit)",
+      processor: "64-bit dual-core processor; 2.0 GHz or higher recommended",
+      ram: "4 GB RAM minimum; additional memory may be needed for external AI tools or local models",
+      storage: "At least 300 MB free disk space recommended",
+      architecture: "x64 (64-bit Intel/AMD)",
+      additional: ["Microphone and audio output for voice workflows", "Internet connection and a valid provider API key for cloud AI", "Local model runtime required for Ollama-based workflows"],
+    },
+    releases: [
+      {
+        version: "1.0.0",
+        date: "2026-12-29",
+        isLatest: true,
+        highlight: "Native .NET 10 Windows release with six visual themes, permanent Settings access, and self-contained Windows packages.",
+        changes: [
+          "Rebranded the ITACHI-based desktop application as AURIX.",
+          "Added six distinct theme environments with original artwork, theme-specific chrome, borders, lighting, and particles.",
+          "Added permanent Settings and Themes access from the command dock.",
+          "Added persistent theme selection and particle-density preferences.",
+          "Built AURIX-Setup-1.0.0-x64.exe and AURIX-Portable-1.0.0-x64.zip.",
+          "Captured and reviewed genuine 1440×900 screenshots of all six themes and key interface states.",
+        ],
+        fixes: [
+          "Fixed theme artwork rendering and theme-specific accent colours.",
+          "Fixed dock layout overlap and speaking-caption positioning.",
+          "Fixed repeated Settings launch so an existing Settings window is brought to the foreground.",
+        ],
+        knownIssues: [
+          "503 of 510 automated tests passed; seven failures require optional media samples or wake-word ONNX model assets.",
+          "Live cloud API requests were not verified because provider credentials were not configured during testing.",
+          "Android APK is not included in this Windows release.",
+          "Cold startup on low-spec hardware can take approximately 43–53 seconds while Direct3D shaders compile.",
+          "Windows installer is unsigned and may trigger SmartScreen.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Which operating systems are supported?",
+        answer: "The 1.0.0 packages are for 64-bit Windows 10 and Windows 11. An Android APK has not been released as part of this build.",
+      },
+      {
+        question: "Which AI providers can I configure?",
+        answer: "The provider registry includes Gemini, OpenAI, Anthropic Claude, OpenRouter, Groq, Ollama, and an offline fast path. Cloud providers require your own API credentials, and their live connections were not verified in the published test run.",
+      },
+      {
+        question: "What themes are included?",
+        answer: "Aurora Nexus, Cosmic Purple, Green Forest, Cherry Blossom, Cozy Winter, and Obsidian Elite. Each theme changes more than the accent colour, including artwork, lighting, borders, and ambient effects.",
+      },
+      {
+        question: "Are the public download links ready?",
+        answer: "The Windows installer and portable ZIP have been built and verified locally. Public download links will be enabled once the release files are uploaded to the official hosting location.",
+      },
+    ],
   },
 ];
 
