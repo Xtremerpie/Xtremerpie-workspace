@@ -773,13 +773,6 @@ export const apps: AppData[] = [
         platform: "windows",
         isPrimary: true,
       },
-      portable: {
-        label: "AURIX Portable Edition (.zip)",
-        url: "https://drive.google.com/file/d/16NN6B0iIE3kCHFrUTLrqMFz3wgYWN1Ai/view?usp=drive_link",
-        fileSize: "83.79 MB",
-        format: "zip",
-        platform: "windows",
-      },
     },
     features: [
       {
