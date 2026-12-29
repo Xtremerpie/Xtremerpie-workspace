@@ -747,7 +747,7 @@ export const apps: AppData[] = [
         answer: "It is being engineered primarily in TypeScript and Python for optimal performance and cross-platform automation capabilities.",
       },
     ],
-  },,
+  },
   {
     id: "aurix",
     name: "AURIX",
@@ -895,7 +895,90 @@ export const apps: AppData[] = [
       },
     ],
   },
-];
+  {
+    id: "eclipse-cyber",
+    name: "ECLIPSE-CYBER",
+    tagline: "Your Workspace. Ready in One Click.",
+    version: "0.1.0",
+    status: "development",
+    category: "Productivity",
+    description: "A desktop tab-launch automation tool that helps you open a chosen set of websites and work tabs quickly using saved launch presets.",
+    longDescription: "ECLIPSE-CYBER is a productivity automation concept for people who repeatedly open the same websites at the start of a study session, coding sprint, research task, or daily workflow. Create named workspace presets, add the sites you need, and launch the whole set with one action instead of opening each tab manually. The project is being positioned as a fast, simple workspace launcher; advanced scheduling, browser integrations, and cross-device sync should only be listed as features once implemented and tested.",
+    problemSolved: "Repeatedly opening the same websites wastes time and makes it easy to forget an important tab. ECLIPSE-CYBER aims to turn that routine into a reusable one-click launch workflow.",
+    whoIsItFor: "Students, developers, researchers, and anyone who starts work by opening a predictable collection of websites.",
+    logo: "/images/apps/eclipse-cyber.svg",
+    platform: "Windows desktop (planned)",
+    releaseDate: "2026-12-29",
+    featured: true,
+    downloads: {},
+    features: [
+      {
+        title: "One-Click Workspace Launch",
+        description: "Launch a saved group of websites together instead of opening every tab individually.",
+        iconName: "Zap",
+        highlight: true,
+      },
+      {
+        title: "Named Launch Presets",
+        description: "Organize tab collections into named presets such as Study, Development, Research, or Daily Work.",
+        iconName: "Layers",
+        highlight: true,
+      },
+      {
+        title: "Quick Website Management",
+        description: "Add, remove, and reorder website entries in each workspace preset.",
+        iconName: "PanelsTopLeft",
+      },
+      {
+        title: "Browser-Aware Launching",
+        description: "Designed to open selected links in the user's chosen browser, subject to the final desktop integration.",
+        iconName: "Globe",
+      },
+    ],
+    screenshots: [],
+    installation: [
+      {
+        step: 1,
+        title: "Follow Development",
+        description: "ECLIPSE-CYBER is currently in development. Public installers and setup instructions will be added after a tested release is available.",
+      },
+    ],
+    requirements: {
+      os: "Windows 10 / Windows 11 (planned)",
+      processor: "Modern 64-bit processor",
+      ram: "2 GB RAM minimum (planned)",
+      storage: "100 MB free disk space (planned)",
+      architecture: "x64 (64-bit)",
+      additional: ["A supported web browser"],
+    },
+    releases: [
+      {
+        version: "0.1.0",
+        date: "2026-12-29",
+        isLatest: true,
+        highlight: "Initial project listing and product direction.",
+        changes: [
+          "Defined one-click launch presets for groups of websites.",
+          "Outlined a simple workflow for study, development, research, and daily browsing sessions.",
+        ],
+        knownIssues: [
+          "No public installer is available yet.",
+          "The listing describes the planned product direction, not a verified released build.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "What does ECLIPSE-CYBER do?",
+        answer: "It is being developed to open a saved group of websites quickly with one click, using reusable workspace presets.",
+      },
+      {
+        question: "Can I download it now?",
+        answer: "Not yet. The project is listed as in development; download links will appear after a working build is tested and released.",
+      },
+    ],
+  },
+]; 
 
 export function getAppById(id: string): AppData | undefined {
   return apps.find((app) => app.id.toLowerCase() === id.toLowerCase());
