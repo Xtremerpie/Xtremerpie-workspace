@@ -16,6 +16,39 @@ export interface UpdateItem {
 
 export const updates: UpdateItem[] = [
   {
+    id: "update-aurix-1-0",
+    date: "2026-12-29",
+    title: "AURIX v1.0.0 Windows Release Published",
+    category: "release",
+    appId: "aurix",
+    appName: "AURIX",
+    version: "1.0.0",
+    summary: "The native Windows AI command environment now has a public Google Drive download link.",
+    details: [
+      "Published the AURIX Windows installer link on its application page.",
+      "Includes six visual themes, animated AI cockpit, voice-oriented controls, and persistent Settings.",
+      "Cloud AI providers require the user's own credentials; Android is not included in this Windows release.",
+    ],
+    links: [{ label: "Download AURIX", url: "/apps/aurix" }],
+  },
+  {
+    id: "update-eclipse-cyber-0-1",
+    date: "2026-12-29",
+    title: "ECLIPSE-CYBER v0.1.0 Build Published",
+    category: "release",
+    appId: "eclipse-cyber",
+    appName: "ECLIPSE-CYBER",
+    version: "0.1.0",
+    summary: "A Windows build link is now available for the one-click workspace and tab-launch automation project.",
+    details: [
+      "Added the current Windows build to the application download page.",
+      "Product direction focuses on launching saved groups of websites for study, development, research, and daily work.",
+      "Review the included build and its compatibility after downloading; advanced integrations are not claimed unless present in the build.",
+    ],
+    links: [{ label: "Download ECLIPSE-CYBER", url: "/apps/eclipse-cyber" }],
+  },
+
+  {
     id: "update-xtreme-browser-0-6",
     date: "2026-10-18",
     title: "Xtreme AI Browser v0.6.0 Released",
