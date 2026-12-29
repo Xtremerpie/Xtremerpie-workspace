@@ -753,7 +753,7 @@ export const apps: AppData[] = [
     name: "AURIX",
     tagline: "A Personal AI Command Environment — Six Worlds. One Assistant.",
     version: "1.0.0",
-    status: "development",
+    status: "available",
     category: "AI Tools",
     description: "A native Windows desktop AI assistant with an animated holographic interface, voice interaction, six immersive visual themes, persistent settings, and configurable AI providers.",
     longDescription: "AURIX 1.0 is a native C# and .NET 10 desktop AI environment reimagined from the ITACHI codebase. Its interface combines a central AI cockpit with an animated visual system, a permanent command dock, a dedicated Settings window, and six distinct atmospheric themes. The Windows release has been compiled, launched, visually inspected, and packaged as a self-contained installer and portable archive. Cloud AI providers can be configured by the user; live cloud API calls still require provider credentials and have not been verified in this release report.",
@@ -767,7 +767,7 @@ export const apps: AppData[] = [
     downloads: {
       windowsInstaller: {
         label: "AURIX Windows Installer (.exe)",
-        url: "",
+        url: "https://drive.google.com/uc?export=download&id=16NN6B0iIE3kCHFrUTLrqMFz3wgYWN1Ai",
         fileSize: "83.84 MB",
         format: "exe",
         platform: "windows",
@@ -775,7 +775,7 @@ export const apps: AppData[] = [
       },
       portable: {
         label: "AURIX Portable Edition (.zip)",
-        url: "",
+        url: "https://drive.google.com/file/d/16NN6B0iIE3kCHFrUTLrqMFz3wgYWN1Ai/view?usp=drive_link",
         fileSize: "83.79 MB",
         format: "zip",
         platform: "windows",
@@ -821,7 +821,7 @@ export const apps: AppData[] = [
       {
         step: 1,
         title: "Download the AURIX Release",
-        description: "The Windows installer and portable package have been built, but public download links are not connected yet. Download buttons will be enabled after the release files are hosted.",
+        description: "Download the AURIX Windows package using the official download button above. If Google Drive opens a preview, use its Download control.",
       },
       {
         step: 2,
@@ -891,7 +891,7 @@ export const apps: AppData[] = [
       },
       {
         question: "Are the public download links ready?",
-        answer: "The Windows installer and portable ZIP have been built and verified locally. Public download links will be enabled once the release files are uploaded to the official hosting location.",
+        answer: "The Windows release is hosted on Google Drive. Use the download button on this page to access the package.",
       },
     ],
   },
@@ -900,17 +900,26 @@ export const apps: AppData[] = [
     name: "ECLIPSE-CYBER",
     tagline: "Your Workspace. Ready in One Click.",
     version: "0.1.0",
-    status: "development",
+    status: "available",
     category: "Productivity",
     description: "A desktop tab-launch automation tool that helps you open a chosen set of websites and work tabs quickly using saved launch presets.",
     longDescription: "ECLIPSE-CYBER is a productivity automation concept for people who repeatedly open the same websites at the start of a study session, coding sprint, research task, or daily workflow. Create named workspace presets, add the sites you need, and launch the whole set with one action instead of opening each tab manually. The project is being positioned as a fast, simple workspace launcher; advanced scheduling, browser integrations, and cross-device sync should only be listed as features once implemented and tested.",
     problemSolved: "Repeatedly opening the same websites wastes time and makes it easy to forget an important tab. ECLIPSE-CYBER aims to turn that routine into a reusable one-click launch workflow.",
     whoIsItFor: "Students, developers, researchers, and anyone who starts work by opening a predictable collection of websites.",
     logo: "/images/apps/eclipse-cyber.svg",
-    platform: "Windows desktop (planned)",
+    platform: "Windows 10 / 11 (64-bit)",
+    fileSize: "Google Drive hosted release",
     releaseDate: "2026-12-29",
     featured: true,
-    downloads: {},
+    downloads: {
+      windowsInstaller: {
+        label: "ECLIPSE-CYBER Windows Download",
+        url: "https://drive.google.com/uc?export=download&id=1lPLphjIsJnwbGd5XsMeTmqtXHEp7ryYf",
+        format: "exe",
+        platform: "windows",
+        isPrimary: true,
+      },
+    },
     features: [
       {
         title: "One-Click Workspace Launch",
@@ -962,15 +971,14 @@ export const apps: AppData[] = [
           "Outlined a simple workflow for study, development, research, and daily browsing sessions.",
         ],
         knownIssues: [
-          "No public installer is available yet.",
-          "The listing describes the planned product direction, not a verified released build.",
+          "This listing links to the current shared Windows build; confirm its included features and compatibility after installation.",
         ],
       },
     ],
     faq: [
       {
         question: "What does ECLIPSE-CYBER do?",
-        answer: "It is being developed to open a saved group of websites quickly with one click, using reusable workspace presets.",
+        answer: "ECLIPSE-CYBER is designed to open saved groups of websites quickly using reusable workspace presets.",
       },
       {
         question: "Can I download it now?",
