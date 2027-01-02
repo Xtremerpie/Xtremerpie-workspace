@@ -89,7 +89,7 @@ export const apps: AppData[] = [
       "Developers, researchers, and privacy-conscious users seeking an AI-integrated browser with local sandboxing, multiple isolated profiles, and direct desktop automation.",
     logo: "/images/apps/xtreme-browser.svg",
     platform: "Windows 10 / 11 (64-bit)",
-    fileSize: "116.2 MB",
+    fileSize: "See Google Drive file details",
     releaseDate: "2027-01-02",
     featured: true,
     githubUrl: "https://github.com/Xtremerpie",
