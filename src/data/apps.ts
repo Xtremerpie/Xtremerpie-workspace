@@ -77,12 +77,12 @@ export const apps: AppData[] = [
     id: "xtreme-ai-browser",
     name: "Xtreme AI Browser",
     tagline: "AI-Powered Next-Generation Desktop Browser",
-    version: "0.8.4",
+    version: "0.9.0",
     status: "available",
     category: "AI Tools",
-    description: "An AI-powered desktop browser with integrated Rafail AI, profiles, identity management, and advanced privacy tools.",
+    description: "Xtreme AI Browser v0.9.0 brings a refreshed browsing experience with Rafail AI, multi-profile workflows, premium themes, improved media and document handling, and smarter tab management.",
     longDescription:
-      "Xtreme AI Browser redefines how you interact with the modern web. Engineered from the ground up for power users, developers, and researchers, it seamlessly embeds Rafail AI directly into your browsing workflows. From multi-identity sandboxes and instant page summarization to script-assisted automation and native ad-blocking, Xtreme AI Browser keeps your browsing fast, isolated, and intelligent.",
+      "Xtreme AI Browser is a Windows desktop browser built around a focused browsing workflow and Rafail AI assistance. Version 0.9.0 introduces a refreshed interface, premium theme direction, configurable motion, improved tab and drag-and-drop workflows, integrated media and document viewing, profile and account improvements, downloads, and website-app installation support. Feature availability depends on the included build and supported system capabilities.",
     problemSolved:
       "Standard web browsers consume gigabytes of memory, track user activities relentlessly, and isolate AI into disjointed chat tabs. Xtreme AI Browser brings local AI assistance directly to the DOM and user viewport while enforcing strict zero-telemetry identity boundaries between your tasks.",
     whoIsItFor:
@@ -90,25 +90,17 @@ export const apps: AppData[] = [
     logo: "/images/apps/xtreme-browser.svg",
     platform: "Windows 10 / 11 (64-bit)",
     fileSize: "116.2 MB",
-    releaseDate: "2026-12-17",
+    releaseDate: "2027-01-02",
     featured: true,
     githubUrl: "https://github.com/Xtremerpie",
     downloads: {
       windowsInstaller: {
-        label: "Windows Installer (.exe)",
-        url: "https://drive.google.com/file/d/1__Mc-1RcltZEZyg1QCxrN1Ruz9qvh-ch/view?usp=drive_link", // Replace with your Google Drive share or direct link
-        fileSize: "116.2 MB",
-        checksum: "8f7e2a9b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f",
+        label: "Download Xtreme AI Browser v0.9.0 (Windows .exe)",
+        url: "https://drive.google.com/uc?export=download&id=19S7Iq8qjcLJE8X5C9G_Y3nh2JAgItX64",
+        fileSize: "See Google Drive file details",
         format: "exe",
         platform: "windows",
         isPrimary: true,
-      },
-      portable: {
-        label: "Portable Version (apk)",
-        url: "https://drive.google.com/file/d/1gm1C8FcPquA7ljP5qI4evmR8Rzhlmkw3/view?usp=drive_link",
-        fileSize: "10.3 MB",
-        format: "portable",
-        platform: "windows",
       },
     },
     features: [
@@ -195,9 +187,30 @@ export const apps: AppData[] = [
     },
     releases: [
       {
+        version: "0.9.0",
+        date: "2027-01-02",
+        isLatest: true,
+        highlight: "Major browser upgrade focused on a premium interface, smoother workflows, media/document viewing, profiles and Rafail AI.",
+        changes: [
+          "Refreshed browser experience with premium themes, animated tab/window transitions and an Xtreme-branded startup experience.",
+          "Improved top tab-strip workflow, tab management and drag-and-drop handling for links and local files.",
+          "Expanded integrated viewing for supported video, PDF, image and document formats.",
+          "Improved profile and Google account workflows, downloads and website-app installation.",
+          "Continued Rafail AI and performance improvements for everyday browsing and productivity.",
+        ],
+        fixes: [
+          "Addressed tab drop behaviour so dropped links and files can open separately without unexpectedly replacing an existing tab.",
+          "Improved settings layout and browser UI stability across supported window sizes.",
+          "Improved handling and error feedback for supported media and document formats.",
+        ],
+        knownIssues: [
+          "Media codec support depends on the packaged Chromium/Electron runtime and the codec used by the file.",
+          "Google sign-in and website installation can depend on provider configuration and website support.",
+        ],
+      },
+      {
         version: "0.6.0",
         date: "2026-06-17",
-        isLatest: true,
         highlight: "Rafail AI 2.0 sidebar integration, enhanced multi-profile sandboxing, and reduced memory footprint.",
         changes: [
           "Introduced real-time AI contextual sidebar with page summarization.",
