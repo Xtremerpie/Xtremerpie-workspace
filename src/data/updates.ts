@@ -16,6 +16,28 @@ export interface UpdateItem {
 
 export const updates: UpdateItem[] = [
   {
+    id: "update-xtreme-browser-0-9",
+    date: "2027-01-02",
+    title: "Xtreme AI Browser v0.9.0 Major Update",
+    category: "release",
+    appId: "xtreme-ai-browser",
+    appName: "Xtreme AI Browser",
+    version: "0.9.0",
+    summary: "The Xtreme AI Browser v0.9.0 Windows download is now listed, with a major update focused on the browser experience, Rafail AI, tabs, media and documents.",
+    details: [
+      "Premium interface direction with refreshed themes, animated browser transitions and Xtreme branding.",
+      "Improved tab workflows and drag-and-drop handling for links and supported local files.",
+      "Integrated viewing improvements for supported video, PDF, image and document formats.",
+      "Profile/account workflow, downloads and website-app installation improvements.",
+      "Review system and codec compatibility notes on the application page before installing.",
+    ],
+    links: [
+      { label: "Download v0.9.0", url: "/apps/xtreme-ai-browser" },
+      { label: "Release details", url: "/apps/xtreme-ai-browser" },
+    ],
+  },
+
+  {
     id: "update-aurix-1-0",
     date: "2026-12-29",
     title: "AURIX v1.0.0 Windows Release Published",
